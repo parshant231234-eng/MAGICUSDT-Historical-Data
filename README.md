@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `MAGICUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `47` months
-- **Total Candles:** `2,038,480` 1-minute candles
-- **Historical Range:** `2022-12-12 08:00:00` to `2026-10-27 23:59:00` (UTC)
+- **Total Months:** `48` months
+- **Total Candles:** `2,054,320` 1-minute candles
+- **Historical Range:** `2022-12-12 08:00:00` to `2026-11-07 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
